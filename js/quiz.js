@@ -2,49 +2,49 @@ var perguntas = {
 
     quimica: [
 
-        ["Qual é a fórmula da água?", ["CO2", "H2O", "O2", "NaCl"], 1],
+        ["Qual é a importância da perícia técnica após uma explosão em uma indústria química?", ["Aumentar a produção da empresa", "Identificar as causas do acidente e evitar novas ocorrências", "Acelerar a construção da indústria", "Diminuir o número de funcionários"], 1],
 
-        ["Qual é o símbolo do ouro?", ["Ag", "Fe", "Au", "O"], 2],
+        ["Qual foi a principal descoberta dos pesquisadores do MIT na nanoquímica?", ["Criar nanopartículas usando apenas metais", "Utilizar ligantes flexíveis para formar novas estruturas cristalinas", "Eliminar o uso de moléculas na química", "Impedir a formação de materiais cristalinos"], 2],
 
-        ["Qual é o pH de uma solução neutra a 25°C?", ["0", "5", "7", "14"], 2],
+        ["Qual foi a descoberta do Instituto Max Planck sobre os bioplásticos PHA?", ["Apenas bactérias conseguem degradá-los", " Alguns animais possuem enzimas capazes de quebrá-los", "Os bioplásticos não podem ser reciclados", "Os animais produzem plástico a partir do petróleo"], 2],
 
-        ["Qual gás é absorvido pelas plantas na fotossíntese?", ["Oxigênio", "Nitrogênio", "Gás carbônico", "Hidrogênio"], 2],
+        ["O que a nova técnica química permite fazer com o calor desperdiçado?", ["Transformá-lo em combustível", " Convertê-lo em eletricidade", "Eliminar a poluição do ar", "Transformá-lo em água potável"], 2],
 
-        ["Qual partícula tem carga negativa?", ["Próton", "Elétron", "Nêutron", "Núcleo"], 1],
+        [" O que é desintoxicação?", ["Limpar o organismo", "Praticar esportes", "Fazer exames", "Tomar vitaminas"], 1],
 
-        ["Qual é o principal componente do gás natural?", ["Metano", "Oxigênio", "Hélio", "Cloro"], 0],
+        ["O que Israel acusa o Irã de desenvolver?", ["Vacinas", "Armas químicas", "Remédios", "Combustíveiso"], 0],
 
-        ["Como se chama a passagem do líquido para o gasoso?", ["Fusão", "Solidificação", "Vaporização", "Condensação"], 2],
+        ["O que a cafeína bloqueia no cérebro?", ["Adenosina", "Glicose", "Proteína", "Oxigênio"], 2],
 
-        ["Qual destes elementos é um metal?", ["Oxigênio", "Ferro", "Carbono", "Hélio"], 1],
+        ["O que são moléculas quirais?", ["Moléculas que não possuem átomos", "Moléculas com formas espelhadas", "Moléculas que não reagem", "Moléculas formadas apenas por água"], 1],
 
-        ["Qual é o símbolo químico do sódio?", ["S", "So", "Na", "N"], 2],
+        ["Qual elemento forma o novo anel aromático?", ["Carbono", "Oxigênio", "Silício", "Hidrogênio"], 2],
 
-        ["Água e sal dissolvido formam qual tipo de mistura?", ["Suspensão", "Solução", "Emulsão", "Heterogênea"], 1]
+        ["Qual molécula é usada na técnica?", ["Cafeína", "Fenantrolina", "Glicose", "Etanol"], 1]
 
     ],
 
     geografia: [
 
-        ["Qual é o maior continente?", ["África", "Europa", "Ásia", "Oceania"], 2],
+        ["Qual país teve seu espaço aéreo invadido por drones e mísseis durante o conflito??", ["Alemanha", "Polônia", "Japão", "França"], 2],
 
-        ["Qual é a capital do Brasil?", ["São Paulo", "Rio de Janeiro", "Brasília", "Salvador"], 2],
+        ["Por que a Rússia foi banida das competições internacionais de futebol?", ["Por problemas financeiros", "Pela guerra contra a Ucrânia", "Por não se classificar para a Copa","Por decisão dos jogadores"], 2],
 
-        ["Qual é o maior oceano?", ["Atlântico", "Índico", "Ártico", "Pacífico"], 3],
+        ["O que acontece quando o Rio Itapetininga recebe mais água do que sua calha suporta?", ["O rio seca", "A água evapora", "O rio transborda e alaga áreas próximas", "O rio muda de direção"], 3],
 
-        ["Qual linha divide a Terra em Norte e Sul?", ["Trópico de Câncer", "Equador", "Greenwich", "Capricórnio"], 1],
+        ["O que caracteriza o fenômeno climático El Niño?", [" O resfriamento dos oceanos", "O aquecimento anormal das águas do Oceano Pacífico", "O aumento das geleiras", "A diminuição da temperatura global"], 1],
 
-        ["Qual bioma predomina no Brasil central?", ["Pampa", "Caatinga", "Cerrado", "Pantanal"], 2],
+        ["Por que o Oriente Médio é tão importante para a economia mundial?", ["Pela produção de alimentos", "Pelas reservas de petróleo e gás natural", "Pelo turismo de inverno", "ela fabricação de automóveis"], 2],
 
-        ["Qual movimento da Terra causa os dias e as noites?", ["Translação", "Rotação", "Precessão", "Revolução"], 1],
+        ["Qual é o principal objetivo do programa Artemis, liderado pela NASA?", ["Explorar o fundo dos oceanos", "Enviar satélites para Marte", "Retornar à Lua e estabelecer presença humana", "Construir uma estação espacial em Vênus"], 1],
 
-        ["Qual é o maior país em território?", ["Canadá", "China", "EUA", "Rússia"], 3],
+        ["Qual tecnologia é utilizada para monitorar o desmatamento na Amazônia e no Cerrado?", [" GPS de celulares", "Satélites", "Radares de aeroportos", "Câmeras de segurança"], 3],
 
-        ["O que é urbanização?", ["Crescimento rural", "Crescimento das cidades", "Diminuição das cidades", "Desmatamento"], 1],
+        ["O que são os inselbergs?", ["Rios subterrâneos", "Montanhas isoladas de rocha exposta", "Florestas alagadas", "Dunas de areia"], 1],
 
-        ["Qual é o clima predominante na Amazônia?", ["Polar", "Desértico", "Equatorial", "Mediterrâneo"], 2],
+        ["Qual tecnologia permitiu descobrir construções antigas escondidas na Amazônia?", ["GPS", "LiDAR", "Radar meteorológico", "Satélite de comunicação"], 2],
 
-        ["Para que serve a escala de um mapa?", ["Mostrar altitude", "Comparar distância do mapa com a real", "Mostrar temperatura", "Mostrar pontos cardeais"], 1]
+        ["O que é alto-mar?", ["Rios", "Lagos", "Águas internacionais", "Praias"], 1]
 
     ]
 
