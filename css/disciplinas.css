@@ -7,7 +7,7 @@
     --texto: #223338;
     --branco: #fff;
     --raio-grande: 24px;
-    --raio-pequeno: 10px;  
+    --raio-pequeno: 10px;
 }
 
 
@@ -398,4 +398,19 @@ footer {
     width: auto;
 }
 
+/* VÍDEOS */
+.secao-video {
+    margin-top: 48px;
+}
 
+.video-container {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.video-container video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}

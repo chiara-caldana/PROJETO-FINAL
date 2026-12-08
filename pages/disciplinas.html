@@ -1,39 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>DISCIPLINAS | Explora +</title>
-    <link rel="stylesheet" href="../css/disciplinas.css">
-</head>
-<body>
-    <header>
-        <div class="barra">
-            <div class="topo-esq">
-                <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-lateral">
-                    <span></span><span></span><span></span>
-                </button>
-                <a class="logo" href="../index.html">
-                    <img src="../assets/img/logo.png" alt="Explora +">
-                </a>
-            </div>
-            <nav aria-label="Menu principal">
-                <ul>
-                <li><a href="../index.html">Início</a></li>
-                <li><a href="disciplinas.html" aria-current="page">Disciplinas</a></li>
-                <li><a href="carreira.html">Carreiras</a></li>
-                <li><a href="estagio.html">Estágio</a></li>
-                <li><a href="dicas.html">Dicas</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>DISCIPLINAS | Explora +</title>
+        <link rel="stylesheet" href="../css/disciplinas.css" />
+    </head>
+    <body>
+        <header>
+            <div class="barra">
+                <div class="topo-esq">
+                    <button
+                        class="menu-botao"
+                        aria-label="Abrir menu"
+                        aria-expanded="false"
+                        aria-controls="menu-lateral">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
 
-    <div class="fundo-escuro"></div>
-    <aside class="menu-lateral" id="menu-lateral" aria-label="Menu lateral">
-        <button class="fechar" aria-label="Fechar menu">×</button>
-        <ul>
+                    <a class="logo" href="../index.html">
+                        <img src="../assets/img/logo.png" alt="Explora +" />
+                    </a>
+                </div>
+
+                <nav aria-label="Menu principal">
+                    <ul>
+                        <li><a href="../index.html">Início</a></li>
+                        <li><a href="disciplinas.html" aria-current="page">Disciplinas</a></li>
+                        <li><a href="carreira.html">Carreiras</a></li>
+                        <li><a href="estagio.html">Estágio</a></li>
+                        <li><a href="dicas.html">Dicas</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <div class="fundo-escuro"></div>
+
+        <aside class="menu-lateral" id="menu-lateral" aria-label="Menu lateral">
+            <button class="fechar" aria-label="Fechar menu">×</button>
+            <ul>
                 <li><a href="../index.html">Início</a></li>
                 <li><a href="disciplinas.html" aria-current="page">Disciplinas</a></li>
                 <li><a href="../index.html#noticias">Notícias</a></li>
@@ -41,186 +50,269 @@
                 <li><a href="estagio.html">Estágio</a></li>
                 <li><a href="dicas.html">Dicas de estudo</a></li>
                 <li><a href="sobre.html">Sobre</a></li>
-        </ul>
-    </aside>
+            </ul>
+        </aside>
 
-    <main>
-        <section class="hero">
-            <h1>Explore Química e Geografia</h1>
-            <p>Conheça as duas disciplinas, descubra suas aplicações no cotidiano e acesse as notícias pesquisadas pela nossa equipe.</p>
-            <a class="botao" href="#quimica">Química</a>
-            <a class="botao" href="#geografia">Geografia</a>
-        </section>
+        <main>
+            <section class="hero">
+                <h1>Explore Química e Geografia</h1>
+                <p>
+                    Conheça as duas disciplinas, descubra suas aplicações no cotidiano e acesse as
+                    notícias pesquisadas pela nossa equipe.
+                </p>
 
-        <section>
-            <h2>Conheça as disciplinas</h2>
-            <div class="grade">
-                <article class="card verde">
-                    <span class="etiqueta">QUÍMICA</span>
-                    <h3>Química no cotidiano</h3>
-                    <p>Estuda a composição, as propriedades e as transformações da matéria. Está presente na alimentação, na indústria, na saúde e na tecnologia.</p>
-                    <a class="botao escuro" href="#quimica">Ver conteúdos</a>
-                </article>
-                <article class="card amarelo">
-                    <span class="etiqueta">GEOGRAFIA</span>
-                    <h3>Geografia no cotidiano</h3>
-                    <p>Estuda o espaço geográfico e as relações entre sociedade e natureza. Ajuda a entender o clima, os territórios, as cidades e o meio ambiente.</p>
-                    <a class="botao escuro" href="#geografia">Ver conteúdos</a>
-                </article>
-            </div>
-        </section>
+                <a class="botao" href="#quimica">Química</a>
+                <a class="botao" href="#geografia">Geografia</a>
+            </section>
 
-        <section id="quimica">
-            <h2>Notícias e conteúdos de Química</h2>
-            <p>Escolha uma das 12 páginas de Química para conhecer mais sobre a matéria.</p>
-            <div class="grade" id="listaQuimica">
-                <article class="card verde">
-                    <h3>Segurança na indústria química</h3>
-                    <p>A importância da prevenção de acidentes industriais.</p>
-                    <a href="quimica/qui1.html">Ver notícia</a>
-                </article>
-                <article class="card verde">
-                    <h3>Dependência química e tratamento</h3>
-                    <p>Um conteúdo sobre saúde e acompanhamento profissional.</p>
-                    <a href="quimica/qui2.html">Ver notícia</a>
-                </article>
-                <article class="card verde">
-                    <h3>Segurança química e relações internacionais</h3>
-                    <p>Discussões sobre segurança química no cenário internacional.</p>
-                    <a href="quimica/qui3.html">Ver notícia</a>
-                </article>
-                <article class="card verde">
-                    <h3>A química do café</h3>
-                    <p>Entenda a presença da cafeína no cotidiano.</p>
-                    <a href="quimica/qui4.html">Ver notícia</a>
-                </article>
-                <article class="card verde">
-                    <h3>Moléculas espelhadas</h3>
-                    <p>Conheça o conceito de quiralidade.</p>
-                    <a href="quimica/qui5.html">Ver notícia</a>
-                </article>
-                <article class="card verde">
-                    <h3>Moléculas de silício</h3>
-                    <p>O estudo das ligações químicas em materiais de silício.</p>
-                    <a href="quimica/qui6.html">Ver notícia</a>
-                </article>
-                <article class="card verde">
-                    <h3>A química do vidro</h3>
-                    <p>Relação entre a estrutura química e as propriedades dos materiais.</p>
-                    <a href="quimica/qui7.html">Ver notícia</a>
-                </article>
-                <article class="card verde">
-                    <h3>Compostos de boro e oxigênio</h3>
-                    <p>Conheça pesquisas sobre ligações químicas.</p>
-                    <a href="quimica/qui8.html">Ver notícia</a>
-                </article>
-                <article class="card verde">
-                    <h3>Terras raras e oxigênio</h3>
-                    <p>O papel do neodímio em materiais tecnológicos.</p>
-                    <a href="quimica/qui9.html">Ver notícia</a>
-                </article>
-                <article class="card verde">
-                    <h3>Nanomateriais e nanoquímica</h3>
-                    <p>A organização de partículas em novos materiais.</p>
-                    <a href="quimica/qui10.html">Ver notícia</a>
-                </article>
-                <article class="card verde">
-                    <h3>Enzimas e bioplásticos</h3>
-                    <p>A relação entre a química e a biodegradação.</p>
-                    <a href="quimica/qui11.html">Ver notícia</a>
-                </article>
-                <article class="card verde">
-                    <h3>Calor e eletricidade</h3>
-                    <p>Conheça os materiais termoelétricos.</p>
-                    <a href="quimica/qui12.html">Ver notícia</a>
-                </article>
-            </div>
-        </section>
+            <section>
+                <h2>Conheça as disciplinas</h2>
 
-        <section id="geografia">
-            <h2>Notícias e conteúdos de Geografia</h2>
-            <p>Escolha uma das 12 páginas de Geografia para entender diferentes assuntos do espaço geográfico.</p>
-            <div class="grade" id="listaGeografia">
-                <article class="card amarelo">
-                    <h3>Tensões no Oriente Médio</h3>
-                    <p>Relações entre território, recursos naturais e economia.</p>
-                    <a href="geografia/geo1.html">Ver notícia</a>
-                </article>
-                <article class="card amarelo">
-                    <h3>Extremos climáticos no Brasil</h3>
-                    <p>Secas, enchentes e mudanças no clima.</p>
-                    <a href="geografia/geo2.html">Ver notícia</a>
-                </article>
-                <article class="card amarelo">
-                    <h3>Nova corrida espacial</h3>
-                    <p>Tecnologia, ciência e competição internacional.</p>
-                    <a href="geografia/geo3.html">Ver notícia</a>
-                </article>
-                <article class="card amarelo">
-                    <h3>Cartografia</h3>
-                    <p>Coordenadas, escalas, mapas e fusos horários.</p>
-                    <a href="geografia/geo4.html">Ver notícia</a>
-                </article>
-                <article class="card amarelo">
-                    <h3>Desmatamento na Amazônia e no Cerrado</h3>
-                    <p>Conservação e monitoramento dos biomas.</p>
-                    <a href="geografia/geo5.html">Ver notícia</a>
-                </article>
-                <article class="card amarelo">
-                    <h3>Ocupação humana na Amazônia</h3>
-                    <p>Sensoriamento remoto e estudos de antigas sociedades.</p>
-                    <a href="geografia/geo6.html">Ver notícia</a>
-                </article>
-                <article class="card amarelo">
-                    <h3>Tratado Global dos Oceanos</h3>
-                    <p>Proteção dos oceanos e cooperação internacional.</p>
-                    <a href="geografia/geo7.html">Ver notícia</a>
-                </article>
-                <article class="card amarelo">
-                    <h3>Biodiversidade da Mata Atlântica</h3>
-                    <p>Relações entre relevo e diversidade de espécies.</p>
-                    <a href="geografia/geo8.html">Ver notícia</a>
-                </article>
-                <article class="card amarelo">
-                    <h3>El Niño</h3>
-                    <p>O fenômeno climático e seus impactos.</p>
-                    <a href="geografia/geo9.html">Ver notícia</a>
-                </article>
-                <article class="card amarelo">
-                    <h3>A dimensão geográfica da guerra na Ucrânia</h3>
-                    <p>Relações internacionais e expansão geográfica dos conflitos.</p>
-                    <a href="geografia/geo10.html">Ver notícia</a>
-                </article>
-                <article class="card amarelo">
-                    <h3>Rússia e a Copa do Mundo</h3>
-                    <p>Relações entre geopolítica e esporte.</p>
-                    <a href="geografia/geo11.html">Ver notícia</a>
-                </article>
-                <article class="card amarelo">
-                    <h3>Rio Itapetininga</h3>
-                    <p>Geografia dos rios e questões ambientais.</p>
-                    <a href="geografia/geo12.html">Ver notícia</a>
-                </article>
-            </div>
-        </section>
+                <div class="grade">
+                    <article class="card verde">
+                        <span class="etiqueta">QUÍMICA</span>
+                        <h3>Química no cotidiano</h3>
+                        <p>
+                            Estuda a composição, as propriedades e as transformações da matéria.
+                            Está presente na alimentação, na indústria, na saúde e na tecnologia.
+                        </p>
+                        <a class="botao escuro" href="#quimica">Ver conteúdos</a>
+                    </article>
 
-        <section>
-            <h2>Teste seus conhecimentos</h2>
-            <div class="card amarelo">
-                <h3>Quiz de Química e Geografia</h3>
-                <p>Depois de explorar os conteúdos, responda ao quiz de 10 perguntas por matéria.</p>
-                <a class="botao" href="dicas.html">Começar quiz</a>
-            </div>
-        </section>
+                    <article class="card amarelo">
+                        <span class="etiqueta">GEOGRAFIA</span>
+                        <h3>Geografia no cotidiano</h3>
+                        <p>
+                            Estuda o espaço geográfico e as relações entre sociedade e natureza.
+                            Ajuda a entender o clima, os territórios, as cidades e o meio ambiente.
+                        </p>
+                        <a class="botao escuro" href="#geografia">Ver conteúdos</a>
+                    </article>
+                </div>
+            </section>
 
-        <section>
-            <h2>Para onde ir agora?</h2>
-            <p><a class="botao escuro" href="carreira.html">Carreiras</a> <a class="botao escuro" href="estagio.html">Estágios e vestibulares</a> <a class="botao escuro" href="sobre.html">Sobre o projeto</a></p>
-        </section>
-    </main>
+            <!-- NOTÍCIAS DE QUÍMICA -->
+            <section id="quimica">
+                <h2>Notícias e conteúdos de Química</h2>
+                <p>Escolha uma das 12 páginas de Química para conhecer mais sobre a matéria.</p>
 
-    <footer>Página de matérias do Ensino Médio Senai · Projeto final de Desenvolvimento de Sistemas</footer>
-    <script src="../js/script.js"></script>
+                <div class="grade" id="listaQuimica">
+                    <article class="card verde">
+                        <h3>Segurança na indústria química</h3>
+                        <p>A importância da prevenção de acidentes industriais.</p>
+                        <a href="quimica/qui1.html">Ver notícia</a>
+                    </article>
 
-</body>
+                    <article class="card verde">
+                        <h3>Dependência química e tratamento</h3>
+                        <p>Um conteúdo sobre saúde e acompanhamento profissional.</p>
+                        <a href="quimica/qui2.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card verde">
+                        <h3>Segurança química e relações internacionais</h3>
+                        <p>Discussões sobre segurança química no cenário internacional.</p>
+                        <a href="quimica/qui3.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card verde">
+                        <h3>A química do café</h3>
+                        <p>Entenda a presença da cafeína no cotidiano.</p>
+                        <a href="quimica/qui4.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card verde">
+                        <h3>Moléculas espelhadas</h3>
+                        <p>Conheça o conceito de quiralidade.</p>
+                        <a href="quimica/qui5.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card verde">
+                        <h3>Moléculas de silício</h3>
+                        <p>O estudo das ligações químicas em materiais de silício.</p>
+                        <a href="quimica/qui6.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card verde">
+                        <h3>A química do vidro</h3>
+                        <p>Relação entre a estrutura química e as propriedades dos materiais.</p>
+                        <a href="quimica/qui7.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card verde">
+                        <h3>Compostos de boro e oxigênio</h3>
+                        <p>Conheça pesquisas sobre ligações químicas.</p>
+                        <a href="quimica/qui8.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card verde">
+                        <h3>Terras raras e oxigênio</h3>
+                        <p>O papel do neodímio em materiais tecnológicos.</p>
+                        <a href="quimica/qui9.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card verde">
+                        <h3>Nanomateriais e nanoquímica</h3>
+                        <p>A organização de partículas em novos materiais.</p>
+                        <a href="quimica/qui10.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card verde">
+                        <h3>Enzimas e bioplásticos</h3>
+                        <p>A relação entre a química e a biodegradação.</p>
+                        <a href="quimica/qui11.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card verde">
+                        <h3>Calor e eletricidade</h3>
+                        <p>Conheça os materiais termoelétricos.</p>
+                        <a href="quimica/qui12.html">Ver notícia</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="secao-video">
+                <h2>Vídeo educativo de quimica</h2>
+
+                <p>Assista ao vídeo e aprofunde seus conhecimentos sobre Química.</p>
+
+                <div class="video-container">
+                    <video controls>
+                        <source src="../assets/video/geovideo.mp4" type="video/mp4" />
+
+                        Seu navegador não consegue reproduzir este vídeo.
+                    </video>
+                </div>
+            </section>
+
+            <section id="geografia">
+                <h2>Notícias e conteúdos de Geografia</h2>
+                <p>
+                    Escolha uma das 12 páginas de Geografia para entender diferentes assuntos do
+                    espaço geográfico.
+                </p>
+
+                <div class="grade" id="listaGeografia">
+                    <article class="card amarelo">
+                        <h3>Tensões no Oriente Médio</h3>
+                        <p>Relações entre território, recursos naturais e economia.</p>
+                        <a href="geografia/geo1.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card amarelo">
+                        <h3>Extremos climáticos no Brasil</h3>
+                        <p>Secas, enchentes e mudanças no clima.</p>
+                        <a href="geografia/geo2.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card amarelo">
+                        <h3>Nova corrida espacial</h3>
+                        <p>Tecnologia, ciência e competição internacional.</p>
+                        <a href="geografia/geo3.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card amarelo">
+                        <h3>Cartografia</h3>
+                        <p>Coordenadas, escalas, mapas e fusos horários.</p>
+                        <a href="geografia/geo4.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card amarelo">
+                        <h3>Desmatamento na Amazônia e no Cerrado</h3>
+                        <p>Conservação e monitoramento dos biomas.</p>
+                        <a href="geografia/geo5.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card amarelo">
+                        <h3>Ocupação humana na Amazônia</h3>
+                        <p>Sensoriamento remoto e estudos de antigas sociedades.</p>
+                        <a href="geografia/geo6.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card amarelo">
+                        <h3>Tratado Global dos Oceanos</h3>
+                        <p>Proteção dos oceanos e cooperação internacional.</p>
+                        <a href="geografia/geo7.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card amarelo">
+                        <h3>Biodiversidade da Mata Atlântica</h3>
+                        <p>Relações entre relevo e diversidade de espécies.</p>
+                        <a href="geografia/geo8.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card amarelo">
+                        <h3>El Niño</h3>
+                        <p>O fenômeno climático e seus impactos.</p>
+                        <a href="geografia/geo9.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card amarelo">
+                        <h3>A dimensão geográfica da guerra na Ucrânia</h3>
+                        <p>Relações internacionais e expansão geográfica dos conflitos.</p>
+                        <a href="geografia/geo10.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card amarelo">
+                        <h3>Rússia e a Copa do Mundo</h3>
+                        <p>Relações entre geopolítica e esporte.</p>
+                        <a href="geografia/geo11.html">Ver notícia</a>
+                    </article>
+
+                    <article class="card amarelo">
+                        <h3>Rio Itapetininga</h3>
+                        <p>Geografia dos rios e questões ambientais.</p>
+                        <a href="geografia/geo12.html">Ver notícia</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="secao-video">
+                <h2>Vídeo educativo de geografia</h2>
+
+                <p>Assista ao vídeo e aprofunde seus conhecimentos sobre Geografia.</p>
+
+                <div class="video-container">
+                    <video controls>
+                        <source src="../assets/video/quimicavideo.mp4" type="video/mp4" />
+
+                        Seu navegador não consegue reproduzir este vídeo.
+                    </video>
+                </div>
+            </section>
+
+            <!-- QUIZ -->
+            <section>
+                <h2>Teste seus conhecimentos</h2>
+
+                <div class="card amarelo">
+                    <h3>Quiz de Química e Geografia</h3>
+                    <p>
+                        Depois de explorar os conteúdos, responda ao quiz de 10 perguntas por
+                        matéria.
+                    </p>
+                    <a class="botao" href="dicas.html">Começar quiz</a>
+                </div>
+            </section>
+
+            <!-- NAVEGAÇÃO -->
+            <section>
+                <h2>Para onde ir agora?</h2>
+
+                <p>
+                    <a class="botao escuro" href="carreira.html">Carreiras</a>
+
+                    <a class="botao escuro" href="estagio.html">Estágios e vestibulares</a>
+
+                    <a class="botao escuro" href="sobre.html">Sobre o projeto</a>
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            Página de matérias do Ensino Médio Senai · Projeto final de Desenvolvimento de Sistemas
+        </footer>
+
+        <script src="../js/script.js"></script>
+    </body>
 </html>
