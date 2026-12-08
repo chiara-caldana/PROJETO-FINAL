@@ -36,10 +36,6 @@ a {
 }
 
 
-
-
-
-
 header {
     background: var(--azul);
     position: sticky;
@@ -94,10 +90,6 @@ nav a:hover, nav a[aria-current="page"] {
 }
 
 
-
-
-
-
 main {
     max-width: 1100px;
     margin: auto;
@@ -134,10 +126,6 @@ h2 {
 }
 
 
-
-
-
-
 .hero {
     margin-top: 32px;
     padding: 56px 36px;
@@ -172,7 +160,7 @@ h2 {
 .card:hover {
     transform: scale(1.04);
     box-shadow: 0 10px 24px rgba(0,31,63,.2);
-}  /* scale + transition */
+}
 
 
 .card.verde {
@@ -200,10 +188,6 @@ h2 {
 }
 
 
-
-
-
-
 .botao {
     display: inline-block;
     background: var(--amarelo);
@@ -226,10 +210,6 @@ h2 {
     background: var(--azul);
     color: var(--branco);
 }
-
-
-
-
 
 
 .lista-simples {
@@ -257,8 +237,6 @@ footer {
     padding: 24px 20px;
     opacity: .95;
 }
-
-
 
 
 .menu-botao {
@@ -304,7 +282,7 @@ footer {
     opacity: 0;
     visibility: hidden;
     transition: opacity .3s ease,visibility .3s ease;
-}  /* opacity + transition */
+}
 
 
 .fundo-escuro.ativo {
@@ -398,19 +376,24 @@ footer {
     width: auto;
 }
 
+
 /* VÍDEOS */
 .secao-video {
     margin-top: 48px;
 }
 
 .video-container {
-    max-width: 700px;
-    margin: 20px auto;
+    max-width: 900px;
+    width: 100%;
+    margin: 24px auto;
 }
 
-.video-container video {
+.video-container iframe {
     width: 100%;
+    aspect-ratio: 16 / 9;
     height: auto;
+    border: 0;
     display: block;
-    border-radius: 10px;
+    border-radius: var(--raio-grande);
+    box-shadow: 0 4px 14px rgba(0,31,63,.15);
 }
