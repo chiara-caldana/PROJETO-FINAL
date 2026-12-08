@@ -1,101 +1,156 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>INÍCIO | Explora +</title>
-<link rel="stylesheet" href="css/style.css">
-<script src="js/script.js" defer></script>
-</head>
-<body>
-<header>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>INÍCIO | Explora +</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <div class="barra">
+                <div class="topo-esq">
+                    <button
+                        class="menu-botao"
+                        aria-label="Abrir menu"
+                        aria-expanded="false"
+                        aria-controls="menu-lateral">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <a class="logo" href="index.html">
+                        <img src="assets/img/logo.png" alt="Logo da equipe" />
+                    </a>
+                </div>
+                <nav aria-label="Menu principal">
+                    <ul>
+                        <li>
+                            <a href="index.html" aria-current="page">Início</a>
+                        </li>
+                        <li>
+                            <a href="pages/disciplinas.html">Disciplinas</a>
+                        </li>
+                        <li>
+                            <a href="pages/carreira.html">Carreiras</a>
+                        </li>
+                        <li>
+                            <a href="pages/estagio.html">Estágio</a>
+                        </li>
+                        <li>
+                            <a href="pages/dicas.html">Dicas</a>
+                        </li>
+                        <li>
+                            <a href="pages/sobre.html">Sobre</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
 
+        <div class="fundo-escuro"></div>
 
-    <div class="barra">
-    <div class="topo-esq">
-    <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-lateral">
-        <span></span>  <span></span>  <span></span>  
-    </button>
-    <a class="logo" href="index.html">
-    <img src="assets/img/logo.png" alt="Logo da equipe">
-    </a>
+        <aside class="menu-lateral" id="menu-lateral" aria-label="Menu lateral">
+            <button class="fechar" aria-label="Fechar menu">×</button>
+            <ul>
+                <li><a href="pages/index.html" aria-current="page">Início</a></li>
+                <li><a href="pages/disciplinas.html">Disciplinas</a></li>
+                <li><a href="pages/disciplinas.html">Notícias</a></li>
+                <li><a href="pages/carreira.html">Carreiras</a></li>
+                <li><a href="pages/estagio.html">Estágio</a></li>
+                <li><a href="pages/dicas.html">Dicas de estudo</a></li>
+                <li><a href="pages/sobre.html">Sobre</a></li>
+            </ul>
+        </aside>
+        <main>
+            <section class="hero">
+                <h1>Estude, descubra e avance no site Explora +</h1>
+                <p>
+                    Um site feito por nós, estudantes do SENAI Valinhos, para estudantes do Ensino
+                    Médio: conteúdos de Química e Geografia, notícias, vídeos e caminhos para o
+                    futuro.
+                </p>
+                <a class="botao" href="pages/disciplinas.html">Ver disciplinas</a>
+            </section>
 
+            <section>
+                <h2>O que você encontra aqui</h2>
+                <div class="grade">
+                    <div class="card">
+                        <h3>Acesso educativo</h3>
+                        <p>Conteúdos úteis e fáceis de acessar, reunidos em um só lugar.</p>
+                    </div>
+                    <div class="card verde">
+                        <h3>Conteúdo que engaja</h3>
+                        <p>
+                            Notícias, vídeos feitos pela nossa equipe e quizzes para estudar de
+                            forma leve.
+                        </p>
+                    </div>
+                    <div class="card amarelo">
+                        <h3>Próximos caminhos</h3>
+                        <p>
+                            Informações sobre vestibulares, carreiras, estágios e estudos
+                            complementares.
+                        </p>
+                    </div>
+                </div>
+            </section>
 
-    </div>
-    <nav aria-label="Menu principal">
-        <ul>
-        <li>
-        <a href="index.html" aria-current="page">Início</a>
-        </li>
-        <li>
-        <a href="pages/disciplinas.html">Disciplinas</a>
-        </li>
-        <li>
-        <a href="pages/carreira.html">Carreiras</a>
-        </li>
-        <li>
-        <a href="pages/estagio.html">Estágio</a>
-        </li>
-        <li>
-        <a href="pages/dicas.html">Dicas</a>
-        </li>
-        <li>
-        <a href="pages/sobre.html">Sobre</a>
-        </li>
-        </ul>
-        </nav>
-    </div>
+            <section id="noticias">
+                <h2>
+                    Notícias em
+                    <strong>DESTAQUE</strong>
+                </h2>
+                <div class="grade">
+                    <article class="card">
+                        <span class="etiqueta">QUÍMICA</span>
+                        <h3>A molécula de silício "impossível"</h3>
+                        <p>
+                            Após quase 50 anos de tentativas frustradas, cientistas sintetizam o
+                            primeiro anel aromático composto inteiramente por silício.
+                        </p>
+                        <a href="pages/quimica/qui6.html">Ver notícia</a>
+                    </article>
+                    <article class="card">
+                        <span class="etiqueta">GEOGRAFIA</span>
+                        <h3>El Niño provoca secas severas no Pacífico</h3>
+                        <p>
+                            O El Niño é um fenômeno climático natural caracterizado pelo aquecimento
+                            anormal das águas do oceano.
+                        </p>
+                        <a href="pages/geografia/geo9.html">Ver notícia</a>
+                    </article>
+                    <article class="card">
+                        <span class="etiqueta">GEOGRAFIA</span>
+                        <h3>Da Alemanha à costa da África</h3>
+                        <p>
+                            Incidente é episódio mais recente de uma série de ocorrências que
+                            reforçam o temor de uma ampliação geográfica do conflito além das linhas
+                            de combate no leste europeu.
+                        </p>
+                        <a href="pages/geografia/geo10.html">Ver notícia</a>
+                    </article>
+                </div>
+            </section>
 
-
-</header>
-
-
-<div class="fundo-escuro"></div>
-
-
-<aside class="menu-lateral" id="menu-lateral" aria-label="Menu lateral">
-<button class="fechar" aria-label="Fechar menu">×</button>
-<ul><li><a href="pages/index.html" aria-current="page">Início</a></li><li><a href="pages/disciplinas.html">Disciplinas</a></li><li><a href="pages/disciplinas.html">Notícias</a></li><li><a href="pages/carreira.html">Carreiras</a></li><li><a href="pages/estagio.html">Estágio</a></li><li><a href="pages/dicas.html">Dicas de estudo</a></li><li><a href="pages/sobre.html">Sobre</a></li></ul>
-</aside>
-<main>
-
-
-<section class="hero">
-<h1>Estude, descubra e avance no site Explora +</h1>
-<p>Um site feito por nós, estudantes do SENAI Valinhos, para estudantes do Ensino Médio: conteúdos de Química e Geografia, notícias, vídeos e caminhos para o futuro.</p>
-<a class="botao" href="pages/disciplinas.html">Ver disciplinas</a>
-</section>
-
-
-<section>
-<h2>O que você encontra aqui</h2>
-<div class="grade">
-<div class="card"><h3>Acesso educativo</h3><p>Conteúdos úteis e fáceis de acessar, reunidos em um só lugar.</p></div>
-<div class="card verde"><h3>Conteúdo que engaja</h3><p>Notícias, vídeos feitos pela nossa equipe e quizzes para estudar de forma leve.</p></div>
-<div class="card amarelo"><h3>Próximos caminhos</h3><p>Informações sobre vestibulares, carreiras, estágios e estudos complementares.</p></div>
-</div>
-</section>
-
-
-<section id="noticias">
-<h2>Notícias em <strong>DESTAQUE</strong></h2>
-<div class="grade">
-<article class="card"><span class="etiqueta">QUÍMICA</span><h3>A molécula de silício "impossível"</h3><p>Após quase 50 anos de tentativas frustradas, cientistas sintetizam o primeiro anel aromático composto inteiramente por silício.</p><a href="pages/quimica/qui6.html">Ver notícia</a></article>
-<article class="card"><span class="etiqueta">GEOGRAFIA</span><h3>El Niño provoca secas severas no Pacífico</h3><p>O El Niño é um fenômeno climático natural caracterizado pelo aquecimento anormal das águas do oceano.</p><a href="pages/geografia/geo9.html">Ver notícia</a></article>
-<article class="card"><span class="etiqueta">GEOGRAFIA</span><h3>Da Alemanha à costa da África</h3><p>Incidente é episódio mais recente de uma série de ocorrências que reforçam o temor de uma ampliação geográfica do conflito além das linhas de combate no leste europeu.</p><a href="pages/geografia/geo10.html">Ver notícia</a></article>
-</div>
-</section>
-
-
-<section>
-<h2>Estude para mais matérias</h2>
-<p>
-<a class="botao escuro" href="https://emanuelly-martins.github.io/aprovae/">História e Português</a> 
-<a class="botao escuro" href="https://guilhermemr25.github.io/portal-educacional-lima/">Matematica e Sociologia</a>
-</p>
-</section>
-
-</main>
-<footer>Página de matérias do Ensino Médio Senai · Projeto final de Desenvolvimento de Sistemas</footer>
-</body>
+            <section>
+                <h2>Estude para mais matérias</h2>
+                <p>
+                    <a class="botao escuro" href="https://emanuelly-martins.github.io/aprovae/">
+                        História e Português
+                    </a>
+                    <a
+                        class="botao escuro"
+                        href="https://guilhermemr25.github.io/portal-educacional-lima/">
+                        Matematica e Sociologia
+                    </a>
+                </p>
+            </section>
+        </main>
+        <footer>
+            Página de matérias do Ensino Médio Senai · Projeto final de Desenvolvimento de Sistemas
+        </footer>
+    </body>
 </html>
